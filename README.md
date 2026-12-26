@@ -6,6 +6,82 @@
 
 ---
 
+## Product Showcase & Demo
+
+### Promo Video (1080p HD)
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/18LLFDG-s8f5ynrg_Av1o9coCX8yeYnWV/view">
+    <img src="./docs/media/promo-poster.png" alt="Life Link Promo Video — Click to watch on Google Drive" width="100%" />
+  </a>
+  <br />
+  <sub><a href="https://drive.google.com/file/d/18LLFDG-s8f5ynrg_Av1o9coCX8yeYnWV/view">Watch the full 41s HD promo video on Google Drive ↗</a> · <a href="https://black-water-080f8ef10.5.azurestaticapps.net">Live Portal ↗</a></sub>
+</p>
+
+### Web Platform (Hospital & Central Blood Bank Portals)
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/media/web/03-blood-bank-dashboard.png" alt="Central Blood Bank Operations Dashboard" width="100%" />
+      <br /><sub><strong>Central Blood Bank Dashboard</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/media/web/02-hospital-dashboard.png" alt="Hospital Operations Dashboard" width="100%" />
+      <br /><sub><strong>Hospital Operations Dashboard</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/media/web/04-inventory-matrix.png" alt="Central Blood Bank Inventory Matrix" width="100%" />
+      <br /><sub><strong>Blood Inventory Matrix</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/media/web/05-qr-custody-chain.png" alt="QR Tracking and Chain of Custody" width="100%" />
+      <br /><sub><strong>QR Tracking &amp; Chain of Custody</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/media/web/06-documents-review.png" alt="Clinical Documents Review" width="100%" />
+      <br /><sub><strong>Documents &amp; Reports Review</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/media/web/01-login.png" alt="Life Link Arabic RTL Sign In" width="100%" />
+      <br /><sub><strong>Platform Sign In (RTL)</strong></sub>
+    </td>
+  </tr>
+</table>
+
+### Mobile Application (Flutter · Patient Companion & Donor Flows)
+
+<table>
+  <tr>
+    <td width="20%" align="center">
+      <img src="./docs/media/mobile/01-patient-companion.png" alt="Patient Companion Home" width="100%" />
+      <br /><sub>Patient Companion</sub>
+    </td>
+    <td width="20%" align="center">
+      <img src="./docs/media/mobile/02-donor-home.png" alt="Donor Home Screen" width="100%" />
+      <br /><sub>Donor Home</sub>
+    </td>
+    <td width="20%" align="center">
+      <img src="./docs/media/mobile/03-urgent-alerts.png" alt="Urgent Blood Alerts" width="100%" />
+      <br /><sub>Urgent Alerts</sub>
+    </td>
+    <td width="20%" align="center">
+      <img src="./docs/media/mobile/04-donation-drives.png" alt="Donation Drives" width="100%" />
+      <br /><sub>Donation Drives</sub>
+    </td>
+    <td width="20%" align="center">
+      <img src="./docs/media/mobile/05-profile-settings.png" alt="Profile and Settings" width="100%" />
+      <br /><sub>Profile &amp; Settings</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Technology Stack
 
 Life Link is engineered with modern, robust technologies tailored for high performance and cross-platform reliability:
